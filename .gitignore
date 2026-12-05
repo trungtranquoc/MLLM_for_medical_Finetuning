@@ -1,0 +1,14 @@
+.env
+.venv/
+.contrastive_venv/
+.hieu_env/
+data/
+sbatch_logs/
+sbatch_scripts/
+*.pyc
+*.png
+*.jpg
+output/
+pretrained/
+path_to_cache_dir/
+__pycache__/
